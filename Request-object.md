@@ -71,3 +71,11 @@ In order to get results, Youtube send this kind of object inside the body part :
 ```
 
 Warning : The page token (provided by the answer) must be used for next requests ^^
+
+```jsx
+{
+  "pageSize":30,
+  "pageToken" : "YOUR_TOKEN",
+  ...
+}
+```
